@@ -13,3 +13,7 @@ This spam filtering tool is not production ready, tokenizing is naively (hehe) s
 - Extract all folders from `./dataset`
 - Run `go run main.go`
 - Profit?
+
+## TODO:
+
+- Try adding gradient boosting categorization
