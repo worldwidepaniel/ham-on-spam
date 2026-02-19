@@ -11,5 +11,5 @@ This spam filtering tool is not production ready, tokenizing is naively (hehe) s
 ## How to run
 
 - Extract all folders from `./dataset`
-- Run go run main.go
+- Run `go run main.go`
 - Profit?
